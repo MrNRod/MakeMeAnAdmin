@@ -102,7 +102,7 @@ Precedence: script parameter (Jamf) → environment variable → managed prefere
 
 | Setting | Jamf | Description | Default |
 | :--- | :--- | :--- | :--- |
-| `companyName` | `$4` | Used in the LaunchDaemon label. Letters, digits, `.`, `_`, `-`. | `MrNRod` |
+| `companyName` | `$4` | Used in the LaunchDaemon label. Letters, digits, `.`, `_`, `-`. | `Acme` |
 | `companyLogo` | `$5` | `https://` URL or absolute path to a PNG/JPEG. | lock icon |
 | `companyLogoDark` | `$7` | Optional Dark Mode variant. | none |
 | `mode` | `$8` | `request`, `enforce` or `preview` (or the first argument, or the `defaultMode` line). | `request` |

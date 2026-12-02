@@ -23,7 +23,7 @@ case "${1:-}" in
     *) mode="${8:-${mode:-$defaultMode}}" ;;
 esac
 companyName="${4:-${companyName:-$(managed_pref companyName)}}"
-companyName="${companyName:-MrNRod}"
+companyName="${companyName:-Acme}"
 companyLogo="${5:-${companyLogo:-$(managed_pref companyLogo)}}"
 companyLogoDark="${7:-${companyLogoDark:-$(managed_pref companyLogoDark)}}"
 
