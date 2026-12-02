@@ -1,0 +1,16 @@
+name: enforce copy matches
+
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: MakeMeAnAdmin-enforce.sh must equal MakeMeAnAdmin.sh with defaultMode="enforce"
+        run: |
+          diff <(sed 's/^defaultMode="request"/defaultMode="enforce"/' MakeMeAnAdmin.sh) MakeMeAnAdmin-enforce.sh \
+            || { echo "Regenerate: sed 's/^defaultMode=\"request\"/defaultMode=\"enforce\"/' MakeMeAnAdmin.sh > MakeMeAnAdmin-enforce.sh"; exit 1; }
