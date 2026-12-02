@@ -1,5 +1,4 @@
 # MakeMeAnAdmin (SwiftDialog Edition)
-Repo: [https://github.com/MrNRod/MakeMeAnAdmin.git](https://github.com/MrNRod/MakeMeAnAdmin.git)
 
 A fork of [Jamf's MakeMeAnAdmin](https://github.com/jamf/MakeMeAnAdmin) that gives a standard user **temporary admin rights** and removes them automatically. Built for **[Fleet](https://fleetdm.com)**; also runs from **Jamf Pro**, **Workspace ONE**, or anything that can run a script as root. UI by [SwiftDialog](https://github.com/swiftDialog/swiftDialog).
 
