@@ -49,10 +49,7 @@ software:
       self_service: true
 ```
 
-**4. `enforce` backstop** (Premium): build a second copy in CI and run it when a grant has expired or its daemon was removed.
-```bash
-sed 's/^defaultMode="request"/defaultMode="enforce"/' MakeMeAnAdmin.sh > lib/scripts/MakeMeAnAdmin-enforce.sh
-```
+**4. `enforce` backstop** (Premium): run [`MakeMeAnAdmin-enforce.sh`](MakeMeAnAdmin-enforce.sh) when a grant has expired or its daemon was removed. It is the main script with only `defaultMode` changed; a workflow fails any change that lets the two drift.
 ```yaml
 controls:
   scripts:
